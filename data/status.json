@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-28T18:23:10.269Z",
+ "checkedAt": "2026-11-29T02:16:36.260Z",
  "maxPriceEur": 1500,
  "sources": {
   "kleinanzeigen": {
@@ -54,7 +54,7 @@
   "bazos-cz": {
    "name": "Bazoš.cz",
    "ok": true,
-   "found": 42,
+   "found": 41,
    "matched": 1,
    "error": null
   },
