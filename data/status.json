@@ -1,12 +1,12 @@
 {
- "checkedAt": "2026-11-30T02:59:36.529Z",
+ "checkedAt": "2026-11-30T07:52:35.170Z",
  "maxPriceEur": 1500,
  "sources": {
   "kleinanzeigen": {
    "name": "Kleinanzeigen",
    "ok": true,
-   "found": 37,
-   "matched": 5,
+   "found": 38,
+   "matched": 6,
    "error": null
   },
   "willhaben": {
@@ -26,7 +26,7 @@
   "2dehands": {
    "name": "2dehands",
    "ok": true,
-   "found": 100,
+   "found": 30,
    "matched": 0,
    "error": null
   },
@@ -74,7 +74,7 @@
   }
  },
  "totals": {
-  "listings": 11,
-  "newThisRun": 0
+  "listings": 12,
+  "newThisRun": 1
  }
 }
