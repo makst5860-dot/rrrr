@@ -1,11 +1,11 @@
 {
- "checkedAt": "2026-12-03T05:15:48.865Z",
+ "checkedAt": "2026-12-03T14:58:29.663Z",
  "maxPriceEur": 1500,
  "sources": {
   "kleinanzeigen": {
    "name": "Kleinanzeigen",
    "ok": true,
-   "found": 34,
+   "found": 33,
    "matched": 5,
    "error": null
   },
@@ -19,7 +19,7 @@
   "marktplaats": {
    "name": "Marktplaats",
    "ok": true,
-   "found": 51,
+   "found": 36,
    "matched": 0,
    "error": null
   },
