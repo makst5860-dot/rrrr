@@ -1,7 +1,20 @@
 {
- "updatedAt": "2026-12-04T06:07:14.538Z",
+ "updatedAt": "2026-12-04T16:05:29.734Z",
  "maxPriceEur": 1500,
  "items": [
+  {
+   "id": "ka:3590280897",
+   "source": "kleinanzeigen",
+   "brand": "Diosna",
+   "title": "Diosna S 120 A (ausfahrbar) hubkneter",
+   "priceEur": 600,
+   "priceText": "600 €",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/diosna-s-120-a-ausfahrbar-hubkneter/3590280897-176-3523",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8b/8bc5472f-6f9d-495d-b22d-5b2979326de5?rule=$_59.AUTO",
+   "location": "10969 Mitte",
+   "firstSeen": "2026-12-04T16:05:29.734Z",
+   "lastSeen": "2026-12-04"
+  },
   {
    "id": "ka:3586494308",
    "source": "kleinanzeigen",
