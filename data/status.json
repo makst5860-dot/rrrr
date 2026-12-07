@@ -1,12 +1,12 @@
 {
- "checkedAt": "2026-12-07T01:17:44.026Z",
+ "checkedAt": "2026-12-07T09:59:38.248Z",
  "maxPriceEur": 1500,
  "sources": {
   "kleinanzeigen": {
    "name": "Kleinanzeigen",
    "ok": true,
-   "found": 31,
-   "matched": 6,
+   "found": 32,
+   "matched": 7,
    "error": null
   },
   "willhaben": {
@@ -19,8 +19,8 @@
   "marktplaats": {
    "name": "Marktplaats",
    "ok": true,
-   "found": 36,
-   "matched": 0,
+   "found": 37,
+   "matched": 1,
    "error": null
   },
   "2dehands": {
@@ -47,14 +47,14 @@
   "bazos-sk": {
    "name": "Bazoš.sk",
    "ok": true,
-   "found": 45,
+   "found": 46,
    "matched": 0,
    "error": null
   },
   "bazos-cz": {
    "name": "Bazoš.cz",
    "ok": true,
-   "found": 40,
+   "found": 41,
    "matched": 1,
    "error": null
   },
@@ -74,7 +74,7 @@
   }
  },
  "totals": {
-  "listings": 13,
-  "newThisRun": 0
+  "listings": 15,
+  "newThisRun": 1
  }
 }
