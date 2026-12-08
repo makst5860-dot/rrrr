@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-07T09:59:38.248Z",
+ "checkedAt": "2026-12-08T00:35:45.236Z",
  "maxPriceEur": 1500,
  "sources": {
   "kleinanzeigen": {
@@ -19,7 +19,7 @@
   "marktplaats": {
    "name": "Marktplaats",
    "ok": true,
-   "found": 37,
+   "found": 36,
    "matched": 1,
    "error": null
   },
@@ -54,7 +54,7 @@
   "bazos-cz": {
    "name": "Bazoš.cz",
    "ok": true,
-   "found": 41,
+   "found": 40,
    "matched": 1,
    "error": null
   },
@@ -75,6 +75,6 @@
  },
  "totals": {
   "listings": 15,
-  "newThisRun": 1
+  "newThisRun": 0
  }
 }
