@@ -1,11 +1,11 @@
 {
- "checkedAt": "2026-12-08T11:55:26.186Z",
+ "checkedAt": "2026-12-09T00:10:21.993Z",
  "maxPriceEur": 1500,
  "sources": {
   "kleinanzeigen": {
    "name": "Kleinanzeigen",
    "ok": true,
-   "found": 31,
+   "found": 33,
    "matched": 6,
    "error": null
   },
@@ -54,7 +54,7 @@
   "bazos-cz": {
    "name": "Bazoš.cz",
    "ok": true,
-   "found": 41,
+   "found": 42,
    "matched": 1,
    "error": null
   },
