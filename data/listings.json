@@ -1,7 +1,20 @@
 {
- "updatedAt": "2026-12-12T04:19:57.845Z",
+ "updatedAt": "2026-12-12T20:53:09.858Z",
  "maxPriceEur": 1500,
  "items": [
+  {
+   "id": "ka:3597433445",
+   "source": "kleinanzeigen",
+   "brand": "Diosna",
+   "title": "Diosna Anschlagmaschinr RS 40CS",
+   "priceEur": 500,
+   "priceText": "500 €",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/diosna-anschlagmaschinr-rs-40cs/3597433445-176-7337",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/05/05470d12-e810-4a7e-ad01-2c3620614b1e?rule=$_59.AUTO",
+   "location": "94315 Straubing",
+   "firstSeen": "2026-12-12T20:53:09.858Z",
+   "lastSeen": "2026-12-12"
+  },
   {
    "id": "ka:3592775932",
    "source": "kleinanzeigen",
