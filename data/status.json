@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-14T01:06:31.872Z",
+ "checkedAt": "2026-12-14T15:49:36.061Z",
  "maxPriceEur": 1500,
  "sources": {
   "kleinanzeigen": {
@@ -19,7 +19,7 @@
   "marktplaats": {
    "name": "Marktplaats",
    "ok": true,
-   "found": 38,
+   "found": 53,
    "matched": 1,
    "error": null
   },
@@ -61,7 +61,7 @@
   "bazos-pl": {
    "name": "Bazoš.pl",
    "ok": true,
-   "found": 2,
+   "found": 3,
    "matched": 0,
    "error": null
   },
