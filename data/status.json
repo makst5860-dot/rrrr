@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-15T01:21:51.563Z",
+ "checkedAt": "2026-12-15T12:19:55.356Z",
  "maxPriceEur": 1500,
  "sources": {
   "kleinanzeigen": {
@@ -42,7 +42,7 @@
    "ok": false,
    "found": 0,
    "matched": 0,
-   "error": "«amasadora kemper»: HTTP 403"
+   "error": "«diosna»: HTTP 403"
   },
   "bazos-sk": {
    "name": "Bazoš.sk",
