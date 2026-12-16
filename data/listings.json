@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T06:39:26.832Z",
+ "updatedAt": "2026-12-16T18:06:33.933Z",
  "maxPriceEur": 1500,
  "items": [
   {
@@ -124,8 +124,8 @@
    "source": "kleinanzeigen",
    "brand": "Kemper",
    "title": "Spiralkneter Kemper",
-   "priceEur": 900,
-   "priceText": "900 €",
+   "priceEur": 700,
+   "priceText": "700 €",
    "url": "https://www.kleinanzeigen.de/s-anzeige/spiralkneter-kemper/2927109036-176-2297",
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4e/4e53a0ae-5f48-4f3e-bfd6-2a1765c9f9bd?rule=$_59.AUTO",
    "location": "06333 Hettstedt",

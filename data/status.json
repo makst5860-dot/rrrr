@@ -1,11 +1,11 @@
 {
- "checkedAt": "2026-12-16T09:45:17.253Z",
+ "checkedAt": "2026-12-16T18:06:33.933Z",
  "maxPriceEur": 1500,
  "sources": {
   "kleinanzeigen": {
    "name": "Kleinanzeigen",
    "ok": true,
-   "found": 31,
+   "found": 32,
    "matched": 6,
    "error": null
   },
