@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-16T06:39:26.832Z",
+ "checkedAt": "2026-12-16T09:45:17.253Z",
  "maxPriceEur": 1500,
  "sources": {
   "kleinanzeigen": {
@@ -39,10 +39,10 @@
   },
   "wallapop": {
    "name": "Wallapop",
-   "ok": true,
-   "found": 1,
-   "matched": 1,
-   "error": null
+   "ok": false,
+   "found": 0,
+   "matched": 0,
+   "error": "«diosna»: HTTP 403"
   },
   "bazos-sk": {
    "name": "Bazoš.sk",
@@ -75,6 +75,6 @@
  },
  "totals": {
   "listings": 14,
-  "newThisRun": 1
+  "newThisRun": 0
  }
 }
