@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-21T10:53:25.980Z",
+ "checkedAt": "2026-12-21T14:53:37.833Z",
  "maxPriceEur": 1500,
  "sources": {
   "kleinanzeigen": {
@@ -39,10 +39,10 @@
   },
   "wallapop": {
    "name": "Wallapop",
-   "ok": true,
+   "ok": false,
    "found": 0,
    "matched": 0,
-   "error": null
+   "error": "«amasadora kemper»: HTTP 403"
   },
   "bazos-sk": {
    "name": "Bazoš.sk",
