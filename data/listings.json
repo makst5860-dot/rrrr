@@ -1,7 +1,20 @@
 {
- "updatedAt": "2027-01-02T02:51:29.043Z",
+ "updatedAt": "2027-01-02T17:27:45.336Z",
  "maxPriceEur": 1500,
  "items": [
+  {
+   "id": "bazos-cz:228434106",
+   "source": "bazos-cz",
+   "brand": "Diosna",
+   "title": "Hnětač těsta",
+   "priceEur": 1185,
+   "priceText": "29 000 Kč",
+   "url": "https://stroje.bazos.cz/inzerat/228434106/hnetac-testa.php",
+   "image": "https://www.bazos.cz/img/1t/106/228434106.jpg",
+   "location": "Kroměříž 768 24",
+   "firstSeen": "2027-01-02T17:27:45.336Z",
+   "lastSeen": "2027-01-02"
+  },
   {
    "id": "wallapop:vjrel8pmkwzk",
    "source": "wallapop",
